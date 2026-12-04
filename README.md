@@ -47,8 +47,8 @@ This project was created for educational and portfolio purposes. All company and
 - <b>Technical documentation</b>
 
 <p align="center">
-Launch the utility: <br/>
-<img src="https://imgur.com/a/6ola4yf" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+JML Workflow Diagram <br/>
+<img src="https://i.imgur.com/WrqG61j.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Select the disk:  <br/>

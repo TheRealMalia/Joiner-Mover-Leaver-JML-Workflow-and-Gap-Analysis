@@ -1,6 +1,6 @@
 <h1>Joiner-Mover-Leaver (JML) Workflow and Gap Analysis</h1>
 
- ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
+
 
 <h2>Project Overview</h2>
 This project demonstrates a simulated Identity and Access Management (IAM) process for a fictional company, Northstar Solutions.
